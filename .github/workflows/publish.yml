@@ -131,8 +131,7 @@ jobs:
             echo "Expected exactly one wheel, found ${#wheels[@]}"
             exit 1
           fi
-          python -m pip install "${wheels[0]}"
-          python -m pip install ".[test]"
+          python -m pip install "${wheels[0]}[test]"
 
       - name: Verify installed wheel version
         env:
